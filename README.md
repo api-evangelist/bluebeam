@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Bluebeam develops smart, simple project efficiency and collaboration software for design and construction professionals worldwide, with its flagship Bluebeam Revu PDF markup and collaboration tool.
+Bluebeam develops smart, simple project efficiency and collaboration software for design and construction professionals worldwide. Its flagship product, Bluebeam Revu, provides powerful PDF markup, document management, and real-time collaboration tools that streamline workflows, improve communication, and reduce project costs across architecture, engineering, and construction industries. The platform also integrates with numerous third‑party tools and supports cloud‑based project sharing and version control.
 
-**Areas:** Construction · PDF · Project Management · Documents
+**Areas:** Construction · PDF · Project Management · Documents · Construction Software · Collaboration · Architecture · Engineering · General Contractors · Subcontractors · Document Management · AI
 
 ## Bluebeam on APIs.io
 
@@ -84,17 +84,31 @@ Everything profiled for Bluebeam is published on APIs.io rather than in this rep
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Bluebeam Webhooks](https://apis.io/asyncapis/bluebeam/bluebeam-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Bluebeam Agentic Access](https://apis.io/agentic-access/bluebeam/bluebeam-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (9)
 
 The data models the API reads and writes.
 
+- [Document](https://apis.io/schemas/bluebeam/bluebeam-document/)
+- [DocumentList](https://apis.io/schemas/bluebeam/bluebeam-document-list/)
+- [MarkupList](https://apis.io/schemas/bluebeam/bluebeam-markup-list/)
 - [Bluebeam Studio Session](https://apis.io/schemas/bluebeam/bluebeam-session/)
+- [SessionList](https://apis.io/schemas/bluebeam/bluebeam-session-list/)
+- [SessionRequest](https://apis.io/schemas/bluebeam/bluebeam-session-request/)
+- [SessionUpdate](https://apis.io/schemas/bluebeam/bluebeam-session-update/)
+- [SessionUser](https://apis.io/schemas/bluebeam/bluebeam-session-user/)
+- [SessionUserList](https://apis.io/schemas/bluebeam/bluebeam-session-user-list/)
 
 #### JSON-LD (1)
 
@@ -112,11 +126,21 @@ Postman and Open Collection request collections.
 - [Bluebeam Studio API](https://apis.io/collections/bluebeam/open-bluebeam-studio/)
 - [Bluebeam Studio Documents Users API](https://apis.io/collections/bluebeam/open-bluebeam-users-api/)
 
-#### Governance rules (1)
+#### Overlays (4)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Bluebeam Documents Api Phrasing Overlay](https://apis.io/overlays/bluebeam/bluebeam-documents-api-phrasing-overlay/)
+- [Bluebeam Markups Api Phrasing Overlay](https://apis.io/overlays/bluebeam/bluebeam-markups-api-phrasing-overlay/)
+- [Bluebeam Sessions Api Phrasing Overlay](https://apis.io/overlays/bluebeam/bluebeam-sessions-api-phrasing-overlay/)
+- [Bluebeam Users Api Phrasing Overlay](https://apis.io/overlays/bluebeam/bluebeam-users-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Bluebeam — jsonschema rules](https://apis.io/rules/bluebeam/bluebeam-jsonschema-spectral-rules/)
+- [Bluebeam API Rules](https://apis.io/rules/bluebeam/bluebeam-rules/)
 
 #### Security (2)
 
@@ -156,14 +180,19 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.bluebeam.com)
 - [Documentation](https://support.bluebeam.com/integrations/develop-integrations.html)
 - [Getting started](https://support.bluebeam.com/developer/getting-started-dev-portal.html)
+- [Pricing](https://www.bluebeam.com/pricing/)
 - [Support](https://community.bluebeam.com/)
+- [Changelog](https://www.bluebeam.com/whats-new/)
 - [Blog](https://blog.bluebeam.com/)
+- [Security](https://www.bluebeam.com/product/security/)
+- [Terms of service](https://www.bluebeam.com/legal/terms-of-use)
+- [Privacy policy](https://www.bluebeam.com/legal/privacy-policy)
 - [GitHub](https://github.com/Bluebeam)
 - [Status](https://status.bluebeam.com/)
 
 ## API Evangelist rating
 
-**Kin Score 34.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 34.9** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -174,7 +203,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 47.6 |
 | Access clarity | 7.9 |
 
-**Agent readiness 22.9** — agent-aware
+**Agent readiness 25.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -197,6 +226,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 26.5** — Horizontal (data, software, accessibility, platform)
 
